@@ -1,91 +1,58 @@
 {
     "status": "success",
     "timezone": "America/New_York",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "is_school_day": true,
     "buildings": [
         {
             "building_id": "MHS",
             "building_name": "Mason High School",
-            "schedule_type": "Wednesday",
-            "cycle_day": "E",
+            "schedule_type": "Thursday",
+            "cycle_day": "F",
             "periods": [
                 {
-                    "period_id": "B1",
-                    "name": "Bell 1",
+                    "period_id": "B4",
+                    "name": "Bell 4",
                     "type": "instructional",
                     "start_time": "07:45",
-                    "end_time": "07:51",
-                    "start_iso": "2026-12-16T07:45:00-05:00",
-                    "end_iso": "2026-12-16T07:51:00-05:00",
-                    "start_epoch": 1797425100,
-                    "end_epoch": 1797425460
-                },
-                {
-                    "period_id": "B1",
-                    "name": "Exam 1",
-                    "type": "exam",
-                    "start_time": "07:51",
-                    "end_time": "09:21",
-                    "start_iso": "2026-12-16T07:51:00-05:00",
-                    "end_iso": "2026-12-16T09:21:00-05:00",
-                    "start_epoch": 1797425460,
-                    "end_epoch": 1797430860
-                },
-                {
-                    "period_id": "B2",
-                    "name": "Bell 2",
-                    "type": "instructional",
-                    "start_time": "09:26",
-                    "end_time": "09:32",
-                    "start_iso": "2026-12-16T09:26:00-05:00",
-                    "end_iso": "2026-12-16T09:32:00-05:00",
-                    "start_epoch": 1797431160,
-                    "end_epoch": 1797431520
-                },
-                {
-                    "period_id": "B2",
-                    "name": "Exam 2",
-                    "type": "exam",
-                    "start_time": "09:32",
-                    "end_time": "11:02",
-                    "start_iso": "2026-12-16T09:32:00-05:00",
-                    "end_iso": "2026-12-16T11:02:00-05:00",
-                    "start_epoch": 1797431520,
-                    "end_epoch": 1797436920
+                    "end_time": "07:50",
+                    "start_iso": "2026-12-17T07:45:00-05:00",
+                    "end_iso": "2026-12-17T07:50:00-05:00",
+                    "start_epoch": 1797511500,
+                    "end_epoch": 1797511800
                 },
                 {
                     "period_id": "B4",
-                    "name": "Bell 4 & Lunches",
-                    "type": "instructional",
-                    "start_time": "11:07",
-                    "end_time": "12:49",
-                    "start_iso": "2026-12-16T11:07:00-05:00",
-                    "end_iso": "2026-12-16T12:49:00-05:00",
-                    "start_epoch": 1797437220,
-                    "end_epoch": 1797443340
-                },
-                {
-                    "period_id": "B3",
-                    "name": "Bell 3",
-                    "type": "instructional",
-                    "start_time": "12:54",
-                    "end_time": "01:00",
-                    "start_iso": "2026-12-16T12:54:00-05:00",
-                    "end_iso": "2026-12-16T01:00:00-05:00",
-                    "start_epoch": 1797443640,
-                    "end_epoch": 1797400800
-                },
-                {
-                    "period_id": "B3",
-                    "name": "Exam 3",
+                    "name": "Exam 4",
                     "type": "exam",
-                    "start_time": "01:00",
-                    "end_time": "02:30",
-                    "start_iso": "2026-12-16T01:00:00-05:00",
-                    "end_iso": "2026-12-16T02:30:00-05:00",
-                    "start_epoch": 1797400800,
-                    "end_epoch": 1797406200
+                    "start_time": "07:50",
+                    "end_time": "09:20",
+                    "start_iso": "2026-12-17T07:50:00-05:00",
+                    "end_iso": "2026-12-17T09:20:00-05:00",
+                    "start_epoch": 1797511800,
+                    "end_epoch": 1797517200
+                },
+                {
+                    "period_id": "B6",
+                    "name": "Bell 6",
+                    "type": "instructional",
+                    "start_time": "09:30",
+                    "end_time": "09:35",
+                    "start_iso": "2026-12-17T09:30:00-05:00",
+                    "end_iso": "2026-12-17T09:35:00-05:00",
+                    "start_epoch": 1797517800,
+                    "end_epoch": 1797518100
+                },
+                {
+                    "period_id": "B6",
+                    "name": "Exam 6",
+                    "type": "exam",
+                    "start_time": "09:35",
+                    "end_time": "11:05",
+                    "start_iso": "2026-12-17T09:35:00-05:00",
+                    "end_iso": "2026-12-17T11:05:00-05:00",
+                    "start_epoch": 1797518100,
+                    "end_epoch": 1797523500
                 }
             ]
         },
@@ -93,7 +60,7 @@
             "building_id": "MMS",
             "building_name": "Mason Middle School",
             "schedule_type": "Regular Day",
-            "cycle_day": "C",
+            "cycle_day": "D",
             "periods": [
                 {
                     "period_id": "CRW",
@@ -101,10 +68,10 @@
                     "type": "instructional",
                     "start_time": "07:40",
                     "end_time": "08:10",
-                    "start_iso": "2026-12-16T07:40:00-05:00",
-                    "end_iso": "2026-12-16T08:10:00-05:00",
-                    "start_epoch": 1797424800,
-                    "end_epoch": 1797426600
+                    "start_iso": "2026-12-17T07:40:00-05:00",
+                    "end_iso": "2026-12-17T08:10:00-05:00",
+                    "start_epoch": 1797511200,
+                    "end_epoch": 1797513000
                 },
                 {
                     "period_id": "P1",
@@ -112,10 +79,10 @@
                     "type": "instructional",
                     "start_time": "08:14",
                     "end_time": "09:04",
-                    "start_iso": "2026-12-16T08:14:00-05:00",
-                    "end_iso": "2026-12-16T09:04:00-05:00",
-                    "start_epoch": 1797426840,
-                    "end_epoch": 1797429840
+                    "start_iso": "2026-12-17T08:14:00-05:00",
+                    "end_iso": "2026-12-17T09:04:00-05:00",
+                    "start_epoch": 1797513240,
+                    "end_epoch": 1797516240
                 },
                 {
                     "period_id": "P2",
@@ -123,10 +90,10 @@
                     "type": "instructional",
                     "start_time": "09:08",
                     "end_time": "09:58",
-                    "start_iso": "2026-12-16T09:08:00-05:00",
-                    "end_iso": "2026-12-16T09:58:00-05:00",
-                    "start_epoch": 1797430080,
-                    "end_epoch": 1797433080
+                    "start_iso": "2026-12-17T09:08:00-05:00",
+                    "end_iso": "2026-12-17T09:58:00-05:00",
+                    "start_epoch": 1797516480,
+                    "end_epoch": 1797519480
                 },
                 {
                     "period_id": "P3",
@@ -134,10 +101,10 @@
                     "type": "instructional",
                     "start_time": "10:02",
                     "end_time": "10:52",
-                    "start_iso": "2026-12-16T10:02:00-05:00",
-                    "end_iso": "2026-12-16T10:52:00-05:00",
-                    "start_epoch": 1797433320,
-                    "end_epoch": 1797436320
+                    "start_iso": "2026-12-17T10:02:00-05:00",
+                    "end_iso": "2026-12-17T10:52:00-05:00",
+                    "start_epoch": 1797519720,
+                    "end_epoch": 1797522720
                 },
                 {
                     "period_id": "P4",
@@ -145,10 +112,10 @@
                     "type": "instructional",
                     "start_time": "10:56",
                     "end_time": "12:34",
-                    "start_iso": "2026-12-16T10:56:00-05:00",
-                    "end_iso": "2026-12-16T12:34:00-05:00",
-                    "start_epoch": 1797436560,
-                    "end_epoch": 1797442440
+                    "start_iso": "2026-12-17T10:56:00-05:00",
+                    "end_iso": "2026-12-17T12:34:00-05:00",
+                    "start_epoch": 1797522960,
+                    "end_epoch": 1797528840
                 },
                 {
                     "period_id": "LA",
@@ -156,10 +123,10 @@
                     "type": "lunch",
                     "start_time": "10:56",
                     "end_time": "11:26",
-                    "start_iso": "2026-12-16T10:56:00-05:00",
-                    "end_iso": "2026-12-16T11:26:00-05:00",
-                    "start_epoch": 1797436560,
-                    "end_epoch": 1797438360
+                    "start_iso": "2026-12-17T10:56:00-05:00",
+                    "end_iso": "2026-12-17T11:26:00-05:00",
+                    "start_epoch": 1797522960,
+                    "end_epoch": 1797524760
                 },
                 {
                     "period_id": "LB",
@@ -167,10 +134,10 @@
                     "type": "lunch",
                     "start_time": "11:30",
                     "end_time": "12:00",
-                    "start_iso": "2026-12-16T11:30:00-05:00",
-                    "end_iso": "2026-12-16T12:00:00-05:00",
-                    "start_epoch": 1797438600,
-                    "end_epoch": 1797440400
+                    "start_iso": "2026-12-17T11:30:00-05:00",
+                    "end_iso": "2026-12-17T12:00:00-05:00",
+                    "start_epoch": 1797525000,
+                    "end_epoch": 1797526800
                 },
                 {
                     "period_id": "LC",
@@ -178,10 +145,10 @@
                     "type": "lunch",
                     "start_time": "12:04",
                     "end_time": "12:34",
-                    "start_iso": "2026-12-16T12:04:00-05:00",
-                    "end_iso": "2026-12-16T12:34:00-05:00",
-                    "start_epoch": 1797440640,
-                    "end_epoch": 1797442440
+                    "start_iso": "2026-12-17T12:04:00-05:00",
+                    "end_iso": "2026-12-17T12:34:00-05:00",
+                    "start_epoch": 1797527040,
+                    "end_epoch": 1797528840
                 },
                 {
                     "period_id": "P5",
@@ -189,10 +156,10 @@
                     "type": "instructional",
                     "start_time": "12:38",
                     "end_time": "13:28",
-                    "start_iso": "2026-12-16T12:38:00-05:00",
-                    "end_iso": "2026-12-16T13:28:00-05:00",
-                    "start_epoch": 1797442680,
-                    "end_epoch": 1797445680
+                    "start_iso": "2026-12-17T12:38:00-05:00",
+                    "end_iso": "2026-12-17T13:28:00-05:00",
+                    "start_epoch": 1797529080,
+                    "end_epoch": 1797532080
                 },
                 {
                     "period_id": "P6",
@@ -200,10 +167,10 @@
                     "type": "instructional",
                     "start_time": "13:32",
                     "end_time": "14:25",
-                    "start_iso": "2026-12-16T13:32:00-05:00",
-                    "end_iso": "2026-12-16T14:25:00-05:00",
-                    "start_epoch": 1797445920,
-                    "end_epoch": 1797449100
+                    "start_iso": "2026-12-17T13:32:00-05:00",
+                    "end_iso": "2026-12-17T14:25:00-05:00",
+                    "start_epoch": 1797532320,
+                    "end_epoch": 1797535500
                 },
                 {
                     "period_id": "P7",
@@ -211,10 +178,10 @@
                     "type": "instructional",
                     "start_time": "14:25",
                     "end_time": "14:30",
-                    "start_iso": "2026-12-16T14:25:00-05:00",
-                    "end_iso": "2026-12-16T14:30:00-05:00",
-                    "start_epoch": 1797449100,
-                    "end_epoch": 1797449400
+                    "start_iso": "2026-12-17T14:25:00-05:00",
+                    "end_iso": "2026-12-17T14:30:00-05:00",
+                    "start_epoch": 1797535500,
+                    "end_epoch": 1797535800
                 }
             ]
         }
